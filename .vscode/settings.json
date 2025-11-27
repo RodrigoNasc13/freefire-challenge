@@ -1,5 +1,11 @@
 {
     "files.associations": {
         "stdio.h": "c"
-    }
+    },
+    "cSpell.words": [
+        "comparacao",
+        "comparacoes",
+        "opcao",
+        "posicao"
+    ]
 }
